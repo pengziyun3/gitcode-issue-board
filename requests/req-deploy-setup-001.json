@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "req-deploy-setup-001",
+  "action": "configure",
+  "status": "running",
+  "stage": "validating",
+  "actor": {
+    "id": "369294279",
+    "login": "pengziyun3"
+  },
+  "runId": "49530805434",
+  "target": null,
+  "scope": null,
+  "summary": "正在校验仓库地址与访问权限",
+  "result": {},
+  "createdAt": "2026-12-15T11:35:50.613Z",
+  "updatedAt": "2026-12-15T11:35:50.613Z"
+}
