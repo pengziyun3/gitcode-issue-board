@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T22:17:34.495Z",
-  "syncedAt": "2026-12-15T22:17:34.495Z",
-  "lastSuccessfulSyncAt": "2026-12-15T22:17:34.495Z",
-  "lastAttemptAt": "2026-12-15T22:17:34.495Z",
+  "updatedAt": "2026-12-15T23:52:27.398Z",
+  "syncedAt": "2026-12-15T23:52:27.398Z",
+  "lastSuccessfulSyncAt": "2026-12-15T23:52:27.398Z",
+  "lastAttemptAt": "2026-12-15T23:52:27.398Z",
   "overallStatus": "ok",
   "viewer": {
     "id": "6a7ed5ecb4312e18b785ad26",
@@ -19,9 +19,9 @@
       "status": "ok",
       "stale": false,
       "accessRevoked": false,
-      "lastAttemptAt": "2026-12-15T22:17:34.495Z",
-      "lastSuccessfulSyncAt": "2026-12-15T22:17:34.495Z",
-      "lastSyncedAt": "2026-12-15T22:17:34.495Z",
+      "lastAttemptAt": "2026-12-15T23:52:27.398Z",
+      "lastSuccessfulSyncAt": "2026-12-15T23:52:27.398Z",
+      "lastSyncedAt": "2026-12-15T23:52:27.398Z",
       "error": null
     },
     {
@@ -32,9 +32,9 @@
       "status": "ok",
       "stale": false,
       "accessRevoked": false,
-      "lastAttemptAt": "2026-12-15T22:17:34.495Z",
-      "lastSuccessfulSyncAt": "2026-12-15T22:17:34.495Z",
-      "lastSyncedAt": "2026-12-15T22:17:34.495Z",
+      "lastAttemptAt": "2026-12-15T23:52:27.398Z",
+      "lastSuccessfulSyncAt": "2026-12-15T23:52:27.398Z",
+      "lastSyncedAt": "2026-12-15T23:52:27.398Z",
       "error": null
     },
     {
@@ -45,9 +45,9 @@
       "status": "ok",
       "stale": false,
       "accessRevoked": false,
-      "lastAttemptAt": "2026-12-15T22:17:34.495Z",
-      "lastSuccessfulSyncAt": "2026-12-15T22:17:34.495Z",
-      "lastSyncedAt": "2026-12-15T22:17:34.495Z",
+      "lastAttemptAt": "2026-12-15T23:52:27.398Z",
+      "lastSuccessfulSyncAt": "2026-12-15T23:52:27.398Z",
+      "lastSyncedAt": "2026-12-15T23:52:27.398Z",
       "error": null
     },
     {
@@ -58,13 +58,13 @@
       "status": "ok",
       "stale": false,
       "accessRevoked": false,
-      "lastAttemptAt": "2026-12-15T22:17:34.495Z",
-      "lastSuccessfulSyncAt": "2026-12-15T22:17:34.495Z",
-      "lastSyncedAt": "2026-12-15T22:17:34.495Z",
+      "lastAttemptAt": "2026-12-15T23:52:27.398Z",
+      "lastSuccessfulSyncAt": "2026-12-15T23:52:27.398Z",
+      "lastSyncedAt": "2026-12-15T23:52:27.398Z",
       "error": null
     }
   ],
   "issues": [],
-  "lastSyncRequestId": "sched-49661358232",
+  "lastSyncRequestId": "sched-49677926302",
   "lastSyncError": null
 }
