@@ -3,15 +3,23 @@
   "id": "req-deploy-setup-001",
   "action": "configure",
   "status": "running",
-  "stage": "configured",
+  "stage": "syncing",
   "actor": {
     "id": "369294279",
     "login": "pengziyun3"
   },
   "runId": "49530805434",
   "target": null,
-  "scope": null,
-  "summary": "设置已保存，准备首次同步",
+  "scope": {
+    "mode": "selected",
+    "repoIds": [
+      "5216749",
+      "5216822",
+      "7299023",
+      "7452166"
+    ]
+  },
+  "summary": "正在读取 GitCode 指派列表与讨论",
   "result": {
     "configured": true,
     "config": {
@@ -22,7 +30,7 @@
     "analysis": null
   },
   "createdAt": "2026-12-15T11:35:50.613Z",
-  "updatedAt": "2026-12-15T11:35:50.613Z",
+  "updatedAt": "2026-12-15T11:36:04.104Z",
   "syncRepoIds": [
     "7452166",
     "5216749",
