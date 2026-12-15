@@ -3,7 +3,7 @@
   "id": "req-deploy-setup-001",
   "action": "configure",
   "status": "running",
-  "stage": "validating",
+  "stage": "configured",
   "actor": {
     "id": "369294279",
     "login": "pengziyun3"
@@ -11,8 +11,23 @@
   "runId": "49530805434",
   "target": null,
   "scope": null,
-  "summary": "正在校验仓库地址与访问权限",
-  "result": {},
+  "summary": "设置已保存，准备首次同步",
+  "result": {
+    "configured": true,
+    "config": {
+      "repoCount": 4,
+      "enabledCount": 4
+    },
+    "sync": null,
+    "analysis": null
+  },
   "createdAt": "2026-12-15T11:35:50.613Z",
-  "updatedAt": "2026-12-15T11:35:50.613Z"
+  "updatedAt": "2026-12-15T11:35:50.613Z",
+  "syncRepoIds": [
+    "7452166",
+    "5216749",
+    "5216822",
+    "7299023"
+  ],
+  "error": null
 }
