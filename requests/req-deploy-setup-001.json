@@ -2,8 +2,8 @@
   "version": 1,
   "id": "req-deploy-setup-001",
   "action": "configure",
-  "status": "running",
-  "stage": "analyzing",
+  "status": "succeeded",
+  "stage": "done",
   "actor": {
     "id": "369294279",
     "login": "pengziyun3"
@@ -19,7 +19,7 @@
       "7452166"
     ]
   },
-  "summary": "快照已同步，正在检查并更新 AI 分析",
+  "summary": "新增 0、更新 0、移出 0",
   "result": {
     "configured": true,
     "config": {
@@ -61,10 +61,11 @@
           "stale": false
         }
       ],
-      "warning": ""
+      "warning": "",
+      "summary": "新增 0、更新 0、移出 0"
     },
     "analysis": {
-      "status": "running",
+      "status": "ok",
       "analyzed": 0,
       "reused": 0,
       "insufficient": 0,
@@ -74,7 +75,7 @@
     }
   },
   "createdAt": "2026-12-15T11:35:50.613Z",
-  "updatedAt": "2026-12-15T11:36:04.104Z",
+  "updatedAt": "2026-12-15T11:36:18.563Z",
   "syncRepoIds": [
     "7452166",
     "5216749",
