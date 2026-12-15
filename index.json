@@ -1,11 +1,70 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T11:35:50.613Z",
-  "syncedAt": null,
-  "lastSuccessfulSyncAt": null,
-  "lastAttemptAt": null,
-  "overallStatus": "empty",
-  "viewer": null,
-  "repos": [],
-  "issues": []
+  "updatedAt": "2026-12-15T11:36:04.104Z",
+  "syncedAt": "2026-12-15T11:36:04.104Z",
+  "lastSuccessfulSyncAt": "2026-12-15T11:36:04.104Z",
+  "lastAttemptAt": "2026-12-15T11:36:04.104Z",
+  "overallStatus": "ok",
+  "viewer": {
+    "id": "6a7ed5ecb4312e18b785ad26",
+    "login": "ziyunpeng",
+    "name": "pengziyun"
+  },
+  "repos": [
+    {
+      "id": "5216749",
+      "fullName": "openFuyao/ray-service",
+      "htmlUrl": "https://gitcode.com/openFuyao/ray-service",
+      "enabled": true,
+      "status": "ok",
+      "stale": false,
+      "accessRevoked": false,
+      "lastAttemptAt": "2026-12-15T11:36:04.104Z",
+      "lastSuccessfulSyncAt": "2026-12-15T11:36:04.104Z",
+      "lastSyncedAt": "2026-12-15T11:36:04.104Z",
+      "error": null
+    },
+    {
+      "id": "5216822",
+      "fullName": "openFuyao/monitoring-dashboard-service",
+      "htmlUrl": "https://gitcode.com/openFuyao/monitoring-dashboard-service",
+      "enabled": true,
+      "status": "ok",
+      "stale": false,
+      "accessRevoked": false,
+      "lastAttemptAt": "2026-12-15T11:36:04.104Z",
+      "lastSuccessfulSyncAt": "2026-12-15T11:36:04.104Z",
+      "lastSyncedAt": "2026-12-15T11:36:04.104Z",
+      "error": null
+    },
+    {
+      "id": "7299023",
+      "fullName": "openFuyao/hermes-router",
+      "htmlUrl": "https://gitcode.com/openFuyao/hermes-router",
+      "enabled": true,
+      "status": "ok",
+      "stale": false,
+      "accessRevoked": false,
+      "lastAttemptAt": "2026-12-15T11:36:04.104Z",
+      "lastSuccessfulSyncAt": "2026-12-15T11:36:04.104Z",
+      "lastSyncedAt": "2026-12-15T11:36:04.104Z",
+      "error": null
+    },
+    {
+      "id": "7452166",
+      "fullName": "openFuyao/InferNex",
+      "htmlUrl": "https://gitcode.com/openFuyao/InferNex",
+      "enabled": true,
+      "status": "ok",
+      "stale": false,
+      "accessRevoked": false,
+      "lastAttemptAt": "2026-12-15T11:36:04.104Z",
+      "lastSuccessfulSyncAt": "2026-12-15T11:36:04.104Z",
+      "lastSyncedAt": "2026-12-15T11:36:04.104Z",
+      "error": null
+    }
+  ],
+  "issues": [],
+  "lastSyncRequestId": "req-deploy-setup-001",
+  "lastSyncError": null
 }
