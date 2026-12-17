@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T20:08:40.925Z",
+  "updatedAt": "2026-12-17T21:14:32.710Z",
   "requests": [
+    {
+      "id": "sched-50159174024",
+      "action": "sync",
+      "status": "running",
+      "createdAt": "2026-12-17T21:14:32.710Z",
+      "updatedAt": "2026-12-17T21:14:32.710Z",
+      "actor": {
+        "id": "369294279",
+        "login": "pengziyun3"
+      },
+      "target": null,
+      "scope": {
+        "mode": "all",
+        "repoIds": [
+          "7452166",
+          "5216749",
+          "5216822",
+          "7299023"
+        ]
+      },
+      "runId": "50159174024",
+      "stage": "syncing",
+      "summary": "正在读取 GitCode 指派列表与讨论",
+      "result": {},
+      "error": null
+    },
     {
       "id": "sched-50146261055",
       "action": "sync",
