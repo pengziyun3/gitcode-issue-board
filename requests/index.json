@@ -23,9 +23,56 @@
         ]
       },
       "runId": "50219693717",
-      "stage": "syncing",
-      "summary": "正在读取 GitCode 指派列表与讨论",
-      "result": {},
+      "stage": "analyzing",
+      "summary": "快照已同步，正在检查并更新 AI 分析",
+      "result": {
+        "sync": {
+          "status": "ok",
+          "syncedAt": "2026-12-18T03:46:58.378Z",
+          "newCount": 0,
+          "updatedCount": 0,
+          "refreshedCount": 0,
+          "removedCount": 0,
+          "unchangedCount": 0,
+          "failedCount": 0,
+          "repos": [
+            {
+              "id": "7452166",
+              "fullName": "openFuyao/InferNex",
+              "status": "ok",
+              "stale": false
+            },
+            {
+              "id": "5216749",
+              "fullName": "openFuyao/ray-service",
+              "status": "ok",
+              "stale": false
+            },
+            {
+              "id": "5216822",
+              "fullName": "openFuyao/monitoring-dashboard-service",
+              "status": "ok",
+              "stale": false
+            },
+            {
+              "id": "7299023",
+              "fullName": "openFuyao/hermes-router",
+              "status": "ok",
+              "stale": false
+            }
+          ],
+          "warning": ""
+        },
+        "analysis": {
+          "status": "running",
+          "analyzed": 0,
+          "reused": 0,
+          "insufficient": 0,
+          "failed": 0,
+          "unavailable": 0,
+          "errors": []
+        }
+      },
       "error": null
     },
     {
