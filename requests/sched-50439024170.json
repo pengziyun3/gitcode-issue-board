@@ -2,8 +2,8 @@
   "version": 1,
   "id": "sched-50439024170",
   "action": "sync",
-  "status": "running",
-  "stage": "analyzing",
+  "status": "succeeded",
+  "stage": "done",
   "actor": {
     "id": "369294279",
     "login": "pengziyun3"
@@ -19,7 +19,7 @@
     ]
   },
   "target": null,
-  "summary": "快照已同步，正在检查并更新 AI 分析",
+  "summary": "新增 0、更新 0、移出 0",
   "result": {
     "sync": {
       "status": "ok",
@@ -56,10 +56,11 @@
           "stale": false
         }
       ],
-      "warning": ""
+      "warning": "",
+      "summary": "新增 0、更新 0、移出 0"
     },
     "analysis": {
-      "status": "running",
+      "status": "ok",
       "analyzed": 0,
       "reused": 0,
       "insufficient": 0,
@@ -69,5 +70,6 @@
     }
   },
   "createdAt": "2026-12-19T03:41:49.951Z",
-  "updatedAt": "2026-12-19T03:41:49.951Z"
+  "updatedAt": "2026-12-19T03:42:03.128Z",
+  "error": null
 }
