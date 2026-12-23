@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T14:54:16.525Z",
+  "updatedAt": "2026-12-23T15:50:03.600Z",
   "requests": [
+    {
+      "id": "sched-51373594159",
+      "action": "sync",
+      "status": "running",
+      "createdAt": "2026-12-23T15:50:03.600Z",
+      "updatedAt": "2026-12-23T15:50:03.600Z",
+      "actor": {
+        "id": "369294279",
+        "login": "pengziyun3"
+      },
+      "target": null,
+      "scope": {
+        "mode": "all",
+        "repoIds": [
+          "7452166",
+          "5216749",
+          "5216822",
+          "7299023"
+        ]
+      },
+      "runId": "51373594159",
+      "stage": "syncing",
+      "summary": "正在读取 GitCode 指派列表与讨论",
+      "result": {},
+      "error": null
+    },
     {
       "id": "sched-51361496915",
       "action": "sync",
@@ -14707,85 +14733,6 @@
             {
               "id": "7299023",
               "fullName": "openFuyao/hermes-router",
-              "status": "ok",
-              "stale": false
-            }
-          ],
-          "warning": "",
-          "summary": "新增 0、更新 0、移出 0"
-        },
-        "analysis": {
-          "status": "ok",
-          "analyzed": 0,
-          "reused": 0,
-          "insufficient": 0,
-          "failed": 0,
-          "unavailable": 0,
-          "errors": []
-        }
-      },
-      "error": null
-    },
-    {
-      "id": "req-deploy-setup-001",
-      "action": "configure",
-      "status": "succeeded",
-      "createdAt": "2026-12-15T11:35:50.613Z",
-      "updatedAt": "2026-12-15T11:36:18.563Z",
-      "actor": {
-        "id": "369294279",
-        "login": "pengziyun3"
-      },
-      "target": null,
-      "scope": {
-        "mode": "selected",
-        "repoIds": [
-          "5216749",
-          "5216822",
-          "7299023",
-          "7452166"
-        ]
-      },
-      "runId": "49530805434",
-      "stage": "done",
-      "summary": "新增 0、更新 0、移出 0",
-      "result": {
-        "configured": true,
-        "config": {
-          "repoCount": 4,
-          "enabledCount": 4
-        },
-        "sync": {
-          "status": "ok",
-          "syncedAt": "2026-12-15T11:36:04.104Z",
-          "newCount": 0,
-          "updatedCount": 0,
-          "refreshedCount": 0,
-          "removedCount": 0,
-          "unchangedCount": 0,
-          "failedCount": 0,
-          "repos": [
-            {
-              "id": "5216749",
-              "fullName": "openFuyao/ray-service",
-              "status": "ok",
-              "stale": false
-            },
-            {
-              "id": "5216822",
-              "fullName": "openFuyao/monitoring-dashboard-service",
-              "status": "ok",
-              "stale": false
-            },
-            {
-              "id": "7299023",
-              "fullName": "openFuyao/hermes-router",
-              "status": "ok",
-              "stale": false
-            },
-            {
-              "id": "7452166",
-              "fullName": "openFuyao/InferNex",
               "status": "ok",
               "stale": false
             }
