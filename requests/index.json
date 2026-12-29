@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T06:27:20.260Z",
+  "updatedAt": "2026-12-29T07:52:24.712Z",
   "requests": [
+    {
+      "id": "sched-52476402359",
+      "action": "sync",
+      "status": "running",
+      "createdAt": "2026-12-29T07:52:24.712Z",
+      "updatedAt": "2026-12-29T07:52:24.712Z",
+      "actor": {
+        "id": "369294279",
+        "login": "pengziyun3"
+      },
+      "target": null,
+      "scope": {
+        "mode": "all",
+        "repoIds": [
+          "7452166",
+          "5216749",
+          "5216822",
+          "7299023"
+        ]
+      },
+      "runId": "52476402359",
+      "stage": "syncing",
+      "summary": "正在读取 GitCode 指派列表与讨论",
+      "result": {},
+      "error": null
+    },
     {
       "id": "sched-52464340944",
       "action": "sync",
@@ -14681,80 +14707,6 @@
         "sync": {
           "status": "ok",
           "syncedAt": "2026-12-20T21:48:42.092Z",
-          "newCount": 0,
-          "updatedCount": 0,
-          "refreshedCount": 0,
-          "removedCount": 0,
-          "unchangedCount": 0,
-          "failedCount": 0,
-          "repos": [
-            {
-              "id": "7452166",
-              "fullName": "openFuyao/InferNex",
-              "status": "ok",
-              "stale": false
-            },
-            {
-              "id": "5216749",
-              "fullName": "openFuyao/ray-service",
-              "status": "ok",
-              "stale": false
-            },
-            {
-              "id": "5216822",
-              "fullName": "openFuyao/monitoring-dashboard-service",
-              "status": "ok",
-              "stale": false
-            },
-            {
-              "id": "7299023",
-              "fullName": "openFuyao/hermes-router",
-              "status": "ok",
-              "stale": false
-            }
-          ],
-          "warning": "",
-          "summary": "新增 0、更新 0、移出 0"
-        },
-        "analysis": {
-          "status": "ok",
-          "analyzed": 0,
-          "reused": 0,
-          "insufficient": 0,
-          "failed": 0,
-          "unavailable": 0,
-          "errors": []
-        }
-      },
-      "error": null
-    },
-    {
-      "id": "sched-50678803127",
-      "action": "sync",
-      "status": "succeeded",
-      "createdAt": "2026-12-20T20:56:23.981Z",
-      "updatedAt": "2026-12-20T20:56:39.656Z",
-      "actor": {
-        "id": "369294279",
-        "login": "pengziyun3"
-      },
-      "target": null,
-      "scope": {
-        "mode": "all",
-        "repoIds": [
-          "7452166",
-          "5216749",
-          "5216822",
-          "7299023"
-        ]
-      },
-      "runId": "50678803127",
-      "stage": "done",
-      "summary": "新增 0、更新 0、移出 0",
-      "result": {
-        "sync": {
-          "status": "ok",
-          "syncedAt": "2026-12-20T20:56:23.981Z",
           "newCount": 0,
           "updatedCount": 0,
           "refreshedCount": 0,
