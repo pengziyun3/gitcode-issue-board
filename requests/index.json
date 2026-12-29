@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:56:32.009Z",
+  "updatedAt": "2026-12-29T08:56:46.692Z",
   "requests": [
     {
       "id": "sched-52486063467",
       "action": "sync",
-      "status": "running",
+      "status": "succeeded",
       "createdAt": "2026-12-29T08:56:32.009Z",
-      "updatedAt": "2026-12-29T08:56:32.009Z",
+      "updatedAt": "2026-12-29T08:56:46.692Z",
       "actor": {
         "id": "369294279",
         "login": "pengziyun3"
@@ -23,8 +23,8 @@
         ]
       },
       "runId": "52486063467",
-      "stage": "analyzing",
-      "summary": "快照已同步，正在检查并更新 AI 分析",
+      "stage": "done",
+      "summary": "新增 0、更新 0、移出 0",
       "result": {
         "sync": {
           "status": "ok",
@@ -61,10 +61,11 @@
               "stale": false
             }
           ],
-          "warning": ""
+          "warning": "",
+          "summary": "新增 0、更新 0、移出 0"
         },
         "analysis": {
-          "status": "running",
+          "status": "ok",
           "analyzed": 0,
           "reused": 0,
           "insufficient": 0,
